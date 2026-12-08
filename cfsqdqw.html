@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toyota Mark II — легенда</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Toyota Mark II</h1>
+    <p class="subtitle">Легендарный седан поколений</p>
+  </header>
+
+  <main>
+    <section class="about">
+      <h2>О модели</h2>
+      <p>
+        Toyota Mark II — классический японский седан бизнес-класса,
+        выпускавшийся с 1968 по 2004 год. Особую любовь в России
+        и Японии завоевали поколения X80 и X90, ставшие символом
+        уличной культуры и надёжности.
+      </p>
+    </section>
+
+    <section class="cars">
+      <h2>Популярные поколения</h2>
+      <div class="card" id="x80">
+        <h3>Mark II X80 (1988–1992)</h3>
+        <p>Классика 90-х: 1G, 1JZ-GTE, привычный силуэт седана.</p>
+        <img src="mark2-x80.jpg" alt="Toyota Mark II X80">
+      </div>
+      <div class="card" id="x90">
+        <h3>Mark II X90 (1992–1996)</h3>
+        <p>Фары-«глаза», более округлый дизайн, мощные рядные шестёрки.</p>
+        <img src="mark2-x90.jpg" alt="Toyota Mark II X90">
+      </div>
+      <div class="card" id="x100">
+        <h3>Mark II X100 (1996–2000)</h3>
+        <p>Плавные линии, турбо-версии 1JZ, современный салон.</p>
+        <img src="mark2-x100.jpg" alt="Toyota Mark II X100">
+      </div>
+      <div class="card" id="x70">
+        <h3>Mark II X70 (1984–1988)</h3>
+        <p>Угловатый «боксистый» силуэт середины 80-х, надёжные рядные моторы.</p>
+        <img src="mark2-x70.jpg" alt="Toyota Mark II X70">
+      </div>
+      <div class="card" id="x110">
+        <h3>Mark II X110 (2000–2004)</h3>
+        <p>Последнее поколение: плавные линии и спортивные версии 1JZ/2JZ.</p>
+        <img src="mark2-x110.jpg" alt="Toyota Mark II X110">
+      </div>
+    </section>
+
+    <section class="count">
+      <h2>Счётчик машин</h2>
+      <button id="addBtn">Добавить Mark II</button>
+      <p class="counter">Всего машин: <span id="count">0</span></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Сайт про Toyota Mark II</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+{
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  color: #222;
+  background: #f4f4f4;
+}
+
+header {
+  background: #1a1a2e;
+  color: #fff;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.4rem;
+}
+
+.subtitle {
+  opacity: 0.85;
+  margin: 8px 0 0;
+}
+
+main {
+  max-width: 760px;
+  margin: auto;
+  padding: 24px;
+}
+
+section {
+  margin-bottom: 32px;
+}
+
+h2 {
+  border-bottom: 2px solid #1a1a2e;
+  padding-bottom: 8px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+  margin-top: 0;
+  color: #16213e;
+}
+
+.card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 12px;
+  display: block;
+}
+
+.count {
+  text-align: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+button {
+  background: #0f3460;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 12px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e94560;
+}
+
+.counter {
+  font-size: 1.2rem;
+  margin-top: 16px;
+}
+
+footer {
+  text-align: center;
+  color: #888;
+  padding: 20px;
+}
+let count = 0;
+const countEl = document.getElementById("count");
+const addBtn = document.getElementById("addBtn");
+
+addBtn.addEventListener("click", () => {
+  count++;
+  countEl.textContent = count;
+});
